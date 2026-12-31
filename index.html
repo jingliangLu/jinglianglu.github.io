@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="卢晶亮，暨南大学经济与社会研究院长聘副教授，主要研究领域为劳动经济学。">
+<title>卢晶亮 | Jingliang Lu</title>
+<style>
+:root{
+  --background:#fff;--ink:#242b2b;--muted:#576161;--accent:#22594e;--rule:#e2e7e4;
+  --type:"Noto Sans SC","PingFang SC","Microsoft YaHei","Segoe UI",Arial,sans-serif;
+  --font-body:16px;--font-small:14px;--font-title:22px;--font-nav:14px;
+  --weight-regular:400;--weight-medium:500;--weight-title:600;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--background);color:var(--ink);font:var(--weight-regular) var(--font-body)/1.75 var(--type)}
+[hidden]{display:none!important}
+[data-lang="en"]{display:none!important}
+html[lang="en"] [data-lang="zh"]{display:none!important}
+html[lang="en"] [data-lang="en"]{display:revert!important}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#163f36;text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 38px}
+header{border-bottom:1px solid var(--rule);border-top:3px solid var(--accent);background:#fff}
+header .wrap{min-height:70px;display:flex;gap:24px;align-items:center;justify-content:space-between}
+.brand{color:var(--ink);font-size:16px;font-weight:var(--weight-title);white-space:nowrap;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:6px 15px}
+nav a{color:var(--muted);font-size:var(--font-nav);font-weight:var(--weight-medium);white-space:nowrap;line-height:1.55;text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav a[aria-current="page"]{color:var(--accent);font-weight:var(--weight-title);border-color:var(--accent)}
+.lang-switch{display:inline-flex;border:1px solid var(--rule);border-radius:3px;overflow:hidden;white-space:nowrap}
+.lang-switch button{font:var(--weight-title) 13px/1.3 var(--type);cursor:pointer;border:0;background:#fff;color:var(--muted);padding:7px 9px}
+.lang-switch button[aria-pressed="true"]{background:var(--accent);color:white}
+main{padding-top:48px!important;padding-bottom:48px!important}
+.profile{display:grid;grid-template-columns:220px minmax(0,1fr);gap:52px;align-items:start}
+.bio,.content{min-width:0}
+.sidebar{display:flex;flex-direction:column;gap:22px;min-width:0}
+.portrait{width:100%;display:block;aspect-ratio:4/5;object-fit:cover;object-position:center;border-radius:3px}
+.sidebar section{padding-bottom:17px;border-bottom:1px solid var(--rule)}
+.sidebar section:last-child{border-bottom:none}
+.sidebar h2{font-size:var(--font-body);font-weight:var(--weight-title);line-height:1.5;margin:0 0 9px}
+.sidebar p{font-size:var(--font-small);line-height:1.75;overflow-wrap:anywhere;margin:0}
+.education{list-style:none;padding:0;margin:0;font-size:var(--font-small)}
+.education li{padding:6px 0;line-height:1.65}
+.education span{display:block;color:var(--muted);font-size:var(--font-small)}
+.name-line{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 11px;margin:0 0 16px;font:var(--weight-title) var(--font-title)/1.4 var(--type);letter-spacing:0}
+.name-line span{font:inherit;color:inherit;white-space:nowrap}
+.role{font-size:var(--font-body);font-weight:var(--weight-regular);line-height:1.7;margin:0 0 17px}
+.role a{color:inherit;text-decoration:none}
+.role a:hover{text-decoration:underline}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 30px}
+.actions a{font-size:var(--font-small);font-weight:var(--weight-medium);line-height:1.55;padding:8px 13px;border-radius:3px;border:1px solid var(--accent);text-decoration:none}
+.actions a:first-child{background:var(--accent);color:white}
+.actions a:hover{background:#e7efea;color:var(--accent)}
+.content section{margin:0 0 26px;padding:24px 0 0;border-top:1px solid var(--rule);scroll-margin-top:20px}
+.content h2{font:var(--weight-title) var(--font-title)/1.4 var(--type);letter-spacing:0;margin:0 0 15px}
+.content p{font-size:var(--font-body);line-height:1.75;margin:0 0 12px}
+.content .translation-note{font-size:var(--font-small);color:var(--muted);line-height:1.6;margin:0 0 9px}
+.pub-list{list-style:none;padding:0;margin:0}
+.pub-item{padding:14px 0;border-bottom:1px solid var(--rule)}
+.pub-item:last-child{border-bottom:none}
+.pub-title{font:var(--weight-title) var(--font-body)/1.65 var(--type)}
+.pub-title a{text-decoration:none}
+.pub-title a:hover{text-decoration:underline}
+.pub-meta,.pub-outlet{font:var(--weight-regular) var(--font-small)/1.65 var(--type);color:var(--muted);margin-top:4px}
+.pub-outlet{margin-top:2px}
+html[data-view]:not([data-view="home"]) .profile{display:block;max-width:830px;margin:0 auto}
+html[data-view]:not([data-view="home"]) .bio{display:block}
+html[data-view]:not([data-view="home"]) .content section.view-first{border-top:0;padding-top:0;margin-top:0}
+main{min-height:calc(100vh - 160px)}
+footer{border-top:1px solid var(--rule);color:var(--muted);font-size:var(--font-small)}
+footer .wrap{padding-top:17px;padding-bottom:20px}
+@media(max-width:1100px){
+  header .wrap{flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;padding-top:13px;padding-bottom:13px}
+  nav{justify-content:flex-start;gap:6px 15px}
+  .wrap{padding-left:28px;padding-right:28px}
+  .profile{gap:36px;grid-template-columns:205px minmax(0,1fr)}
+}
+@media(max-width:695px){
+  :root{--font-title:21px;--font-body:15.5px;--font-small:14px;--font-nav:13px}
+  .wrap{padding-left:22px;padding-right:22px}
+  nav{gap:4px 13px}
+  .profile{display:flex;flex-direction:column;gap:20px}
+  .bio{display:contents}.intro{order:-2}.sidebar{order:-1;width:100%;gap:14px}.content{order:0;width:100%}
+  .portrait{max-width:150px}
+  .sidebar section{padding-bottom:14px}
+  main{padding-top:32px!important;padding-bottom:32px!important}
+  .actions{margin-bottom:0}
+  .content section{padding-top:20px;margin-bottom:24px}
+}
+@media print{header,footer{display:none}body{background:#fff}main{padding:12px 0!important}.wrap{padding:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#home">Jingliang Lu</a><nav aria-label="网站导航"><a href="#home" data-view-link="home"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a><a href="#publications" data-view-link="publications"><span data-lang="zh">学术论文</span><span data-lang="en">Publications</span></a><a href="#briefs" data-view-link="briefs"><span data-lang="zh">政策简报</span><span data-lang="en">Policy Briefs</span></a><a href="#reports" data-view-link="reports"><span data-lang="zh">研究报告</span><span data-lang="en">Research Reports</span></a><a href="#media" data-view-link="media"><span data-lang="zh">评论文章</span><span data-lang="en">Commentary</span></a><a href="#teaching" data-view-link="teaching"><span data-lang="zh">教学</span><span data-lang="en">Teaching</span></a><a href="#service" data-view-link="service"><span data-lang="zh">学术服务</span><span data-lang="en">Academic Service</span></a><a href="#consulting" data-view-link="consulting"><span data-lang="zh">政策咨询</span><span data-lang="en">Policy Consulting</span></a><div class="lang-switch" role="group" aria-label="Language"><button type="button" data-switch="zh" aria-pressed="true" lang="zh-CN">中文</button><button type="button" data-switch="en" aria-pressed="false" lang="en">EN</button></div></nav></div></header>
+<main class="wrap" id="home">
+<div class="profile">
+<aside class="sidebar">
+<img class="portrait" src="https://sites.google.com/sitesv-images-rt/APXyLQecmRcUrhQw6RI1H0-6G5W2NrCPIjt4dp4_Sis9QIT93y_6ZO3_qgOXTm0bDGjsdX-Gm2eT1EpqxPvF9Rm_pwVxCOq3DLG2HcFyfuEqYHIwEZWDFIgEoxOga5oOKLH1vkcrRVFNE6vRI5cc8CCiltGOMvnWzTklPmQGYegAHkj9aikS0uJ6f3QSA7lLNsTAp5AKrp8EZx-ncRBwkoh0peYE6TMLkHr5-OtCNkCiio0=w1280" alt="卢晶亮" onerror="this.hidden=true;this.style.display='none'">
+<section><h2 data-lang="zh">教育背景</h2><h2 data-lang="en">Education</h2><ul data-lang="zh" class="education"><li>上海财经大学<span>经济学博士（2014）</span></li><li>上海财经大学<span>管理学硕士（2009）</span></li><li>合肥工业大学<span>经济学学士（2007）</span></li></ul><ul data-lang="en" class="education"><li>Shanghai University of Finance and Economics<span>Ph.D. in Economics (2014)</span></li><li>Shanghai University of Finance and Economics<span>Master of Management (2009)</span></li><li>Hefei University of Technology<span>B.A. in Economics (2007)</span></li></ul></section>
+<section id="contact"><h2 data-lang="zh">联系方式</h2><h2 data-lang="en">Contact</h2><p data-lang="zh">广州市天河区黄埔大道西601号<br>中惠楼215B（510632）</p><p data-lang="en">Room 215B, Zhonghui Building<br>601 Huangpu Avenue West, Tianhe District, Guangzhou 510632, China</p><p style="margin-top:12px"><a href="mailto:lujingliang11@163.com">lujingliang11@163.com</a><br><a href="mailto:lujingliang11@gmail.com">lujingliang11@gmail.com</a></p></section>
+</aside>
+<div class="bio">
+<div class="intro"><h1 class="name-line"><span class="name-primary" data-lang="zh" lang="zh-CN">卢晶亮</span><span class="name-secondary" data-lang="zh" lang="en">Jingliang Lu</span><span class="name-primary" data-lang="en" lang="en">Jingliang Lu</span><span class="name-secondary" data-lang="en" lang="zh-CN">卢晶亮</span></h1>
+<p class="role" data-lang="zh"><a href="https://iesr.jnu.edu.cn/">暨南大学经济与社会研究院</a><br>长聘副教授</p><p class="role" data-lang="en">Associate Professor (Tenured)<br><a href="https://iesr.jnu.edu.cn/">Institute for Economic and Social Research, Jinan University</a></p>
+<div class="actions"><a href="CV_Jingliang_Lu.pdf" rel="noopener"><span data-lang="zh">个人简历（PDF）</span><span data-lang="en">CV (Chinese, PDF)</span></a><a href="https://scholar.google.com.hk/citations?hl=zh-CN&amp;user=C3gAW6IAAAAJ" rel="noopener"><span data-lang="zh">谷歌学术档案</span><span data-lang="en">Google Scholar</span></a></div></div>
+<div class="content">
+<section id="research"><h2 data-lang="zh">研究简介</h2><h2 data-lang="en">Research</h2><div data-lang="zh">
+<p>卢晶亮的主要研究领域为劳动经济学，研究议题涉及工资结构的演化、二元劳动力市场分割、性别不平等，以及人力资本集聚、全球化、技术进步对劳动力市场的影响等方面。</p>
+<p>学术论文发表于《经济学（季刊）》《财经研究》《劳动经济研究》《计量经济学报》，<em lang="en">Journal of Comparative Economics</em>、<em lang="en">Economic Modelling</em> 等期刊；主持国家自然科学基金青年项目（2017–2019）、广东省哲学社会科学规划项目（2024–2026）。</p></div><div data-lang="en"><p>Jingliang Lu specializes in labor economics. His research examines the evolution of wage structures, dual labor market segmentation, gender inequality, and the effects of human capital agglomeration, globalization, and technological progress on labor markets.</p><p>His work has appeared in <em>China Economic Quarterly</em>, <em>Journal of Finance and Economics</em>, <em>Studies in Labor Economics</em>, <em>China Journal of Econometrics</em>, <em>Journal of Comparative Economics</em>, and <em>Economic Modelling</em>, among others. He has served as principal investigator on a Young Scientists Fund project supported by the National Natural Science Foundation of China (2017–2019) and a project supported by the Guangdong Provincial Philosophy and Social Science Planning Program (2024–2026).</p></div></section>
+<section id="publications" class="listing"><h2 data-lang="zh">学术论文</h2><h2 data-lang="en">Journal Articles</h2><p class="translation-note" data-lang="en">Chinese-language articles are identified in the English citations.</p><ul class="pub-list"><li class="pub-item"><div class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0264999325003943" rel="noopener"><span data-lang="zh">The decline of age-friendly jobs in China: Evidence from online job vacancies</span><span data-lang="en">The decline of age-friendly jobs in China: Evidence from online job vacancies</span></a></div><div class="pub-meta"><span data-lang="zh">Feng, S., Liu, J., &amp; Lu, J. (2026)</span><span data-lang="en">Feng, S., Liu, J., &amp; Lu, J. (2026)</span></div><div class="pub-outlet"><span data-lang="zh">Economic Modelling, 155, Article 107399</span><span data-lang="en">Economic Modelling, 155, Article 107399</span></div></li><li class="pub-item"><div class="pub-title"><a href="https://ccj.pku.edu.cn/article/info?aid=387504630" rel="noopener"><span data-lang="zh">中国城镇劳动力市场的演变：1984—2024</span><span data-lang="en">Evolution of China&#x27;s urban labor market: 1984–2024</span></a></div><div class="pub-meta"><span data-lang="zh">卢晶亮、冯帅章（2025）</span><span data-lang="en">Lu, J., &amp; Feng, S. (2025)</span></div><div class="pub-outlet"><span data-lang="zh">《经济学（季刊）》25(3), 547–564</span><span data-lang="en">China Economic Quarterly, 25(3), 547–564 (in Chinese)</span></div></li><li class="pub-item"><div class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0147596723001002" rel="noopener"><span data-lang="zh">Hukou matters: The heterogeneous local labor market effects of export expansions in China</span><span data-lang="en">Hukou matters: The heterogeneous local labor market effects of export expansions in China</span></a></div><div class="pub-meta"><span data-lang="zh">Feng, S., Lu, J., &amp; Shen, L. (2024)</span><span data-lang="en">Feng, S., Lu, J., &amp; Shen, L. (2024)</span></div><div class="pub-outlet"><span data-lang="zh">Journal of Comparative Economics, 52(1), 321–340</span><span data-lang="en">Journal of Comparative Economics, 52(1), 321–340</span></div></li><li class="pub-item"><div class="pub-title"><a href="https://doi.org/10.12012/CJoE2022-0009" rel="noopener"><span data-lang="zh">样本选择偏误与性别工资差距</span><span data-lang="en">Sample selection bias and gender wage gap</span></a></div><div class="pub-meta"><span data-lang="zh">卢晶亮、孙坚栋、冯帅章（2022）</span><span data-lang="en">Lu, J., Sun, J., &amp; Feng, S. (2022)</span></div><div class="pub-outlet"><span data-lang="zh">《计量经济学报》2(2), 341–361</span><span data-lang="en">China Journal of Econometrics, 2(2), 341–361 (in Chinese)</span></div></li><li class="pub-item"><div class="pub-title"><a href="https://sle.ajcass.com/Magazine/show/?id=79841" rel="noopener"><span data-lang="zh">人的城镇化：农民工的城市劳动力市场融入</span><span data-lang="en">The assimilation of rural migrants in the urban labor market</span></a></div><div class="pub-meta"><span data-lang="zh">卢晶亮、陈技伟、冯帅章（2021）</span><span data-lang="en">Lu, J., Chen, J., &amp; Feng, S. (2021)</span></div><div class="pub-outlet"><span data-lang="zh">《劳动经济研究》9(4), 29–56</span><span data-lang="en">Studies in Labor Economics, 9(4), 29–56 (in Chinese)</span></div></li><li class="pub-item"><div class="pub-title"><a href="https://sle.ajcass.com/Magazine/show/?id=77650" rel="noopener"><span data-lang="zh">人力资本集聚对城市工资与就业增长的影响——来自中国主要城市的证据</span><span data-lang="en">The effect of human capital agglomeration on urban wage and employment growth: Evidence from China&#x27;s major cities</span></a></div><div class="pub-meta"><span data-lang="zh">刘诗濛、王逸飞、卢晶亮（2021）</span><span data-lang="en">Liu, S., Wang, Y., &amp; Lu, J. (2021)</span></div><div class="pub-outlet"><span data-lang="zh">《劳动经济研究》9(1), 27–49</span><span data-lang="en">Studies in Labor Economics, 9(1), 27–49 (in Chinese)</span></div></li><li class="pub-item"><div class="pub-title"><a href="https://ccj.pku.edu.cn/article/info?aid=220115897" rel="noopener"><span data-lang="zh">城镇劳动者工资不平等的演化：1995—2013</span><span data-lang="en">Evolution of urban wage inequality: 1995–2013</span></a></div><div class="pub-meta"><span data-lang="zh">卢晶亮（2018）</span><span data-lang="en">Lu, J. (2018)</span></div><div class="pub-outlet"><span data-lang="zh">《经济学（季刊）》17(4), 1305–1328</span><span data-lang="en">China Economic Quarterly, 17(4), 1305–1328 (in Chinese)</span></div></li><li class="pub-item"><div class="pub-title"><a href="https://ccj.pku.edu.cn/article/info?aid=209605716" rel="noopener"><span data-lang="zh">资本积累与技能工资差距——来自中国的经验证据</span><span data-lang="en">Capital accumulation and skill premium: Evidence from China</span></a></div><div class="pub-meta"><span data-lang="zh">卢晶亮（2017）</span><span data-lang="en">Lu, J. (2017)</span></div><div class="pub-outlet"><span data-lang="zh">《经济学（季刊）》16(2), 577–598</span><span data-lang="en">China Economic Quarterly, 16(2), 577–598 (in Chinese)</span></div></li><li class="pub-item"><div class="pub-title"><a href="https://qks.shufe.edu.cn/J/CJYJ/Article/Details/A160824000348/CN" rel="noopener"><span data-lang="zh">贸易开放、劳动力流动与城镇劳动者性别工资差距——来自1992—2009年中国省际面板数据的经验证据</span><span data-lang="en">Trade openness, labor migration and gender wage gap of urban workers: Empirical evidence from China&#x27;s provincial panel data from 1992 to 2009</span></a></div><div class="pub-meta"><span data-lang="zh">卢晶亮、冯帅章（2015）</span><span data-lang="en">Lu, J., &amp; Feng, S. (2015)</span></div><div class="pub-outlet"><span data-lang="zh">《财经研究》41(12), 15–25</span><span data-lang="en">Journal of Finance and Economics, 41(12), 15–25 (in Chinese)</span></div></li><li class="pub-item"><div class="pub-title"><a href="https://ccj.pku.edu.cn/article/info?id=332364398" rel="noopener"><span data-lang="zh">自然灾害及政府救助对农户收入与消费的影响：来自汶川大地震的经验</span><span data-lang="en">The effects of natural disaster and government aid on the income and consumption of rural households: Evidence from Wenchuan earthquake</span></a></div><div class="pub-meta"><span data-lang="zh">卢晶亮、冯帅章、艾春荣（2014）</span><span data-lang="en">Lu, J., Feng, S., &amp; Ai, C. (2014)</span></div><div class="pub-outlet"><span data-lang="zh">《经济学（季刊）》13(2), 745–766</span><span data-lang="en">China Economic Quarterly, 13(2), 745–766 (in Chinese)</span></div></li></ul></section><section id="chapters" class="listing"><h2 data-lang="zh">图书章节</h2><h2 data-lang="en">Book Chapter</h2><ul class="pub-list"><li class="pub-item"><div class="pub-title"><a href="https://doi.org/10.2499/9780896298743_02" rel="noopener"><span data-lang="zh">The effect of the Wenchuan earthquake and government aid on rural households</span><span data-lang="en">The effect of the Wenchuan earthquake and government aid on rural households</span></a></div><div class="pub-meta"><span data-lang="zh">Feng, S., Lu, J., Nolen, P., &amp; Wang, L. (2016)</span><span data-lang="en">Feng, S., Lu, J., Nolen, P., &amp; Wang, L. (2016)</span></div><div class="pub-outlet"><span data-lang="zh">In K. Z. Chen, Q. Zhang, &amp; C. Hsu (Eds.), Earthquake lessons from China: Coping and rebuilding strategies, pp. 11–34. IFPRI.</span><span data-lang="en">In K. Z. Chen, Q. Zhang, &amp; C. Hsu (Eds.), Earthquake lessons from China: Coping and rebuilding strategies, pp. 11–34. IFPRI.</span></div></li></ul></section><section id="briefs" class="listing"><h2 data-lang="zh">政策简报</h2><h2 data-lang="en">Policy Briefs</h2><ul class="pub-list"><li class="pub-item"><div class="pub-title"><a href="https://www.adb.org/publications/causes-youth-unemployment-peoples-republic-china" rel="noopener"><span data-lang="zh">A closer look at causes of youth unemployment in the People’s Republic of China</span><span data-lang="en">A closer look at causes of youth unemployment in the People’s Republic of China</span></a></div><div class="pub-meta"><span data-lang="zh">Feng, S., Lu, J., Terada-Hagiwara, A., &amp; Qi, W. (2023)</span><span data-lang="en">Feng, S., Lu, J., Terada-Hagiwara, A., &amp; Qi, W. (2023)</span></div><div class="pub-outlet"><span data-lang="zh">ADB Briefs, No. 247</span><span data-lang="en">ADB Briefs, No. 247</span></div></li></ul></section><section id="reports" class="listing"><h2 data-lang="zh">研究报告</h2><h2 data-lang="en">Research Reports</h2><ul class="pub-list"><li class="pub-item"><div class="pub-title"><a href="https://iesr.jnu.edu.cn/2023/0915/c17210a766091/page.htm" rel="noopener"><span data-lang="zh">2023 中国新型灵活就业报告</span><span data-lang="en">2023 Report on New Forms of Flexible Employment in China</span></a></div><div class="pub-meta"><span data-lang="zh">暨南大学经济与社会研究院、智联招聘（2023）</span><span data-lang="en">Institute for Economic and Social Research, Jinan University &amp; Zhaopin (2023)</span></div><div class="pub-outlet"><span data-lang="zh">联合发布</span><span data-lang="en">Joint research report</span></div></li><li class="pub-item"><div class="pub-title"><a href="https://iesr.jnu.edu.cn/2020/0616/c17209a491753/page.psp" rel="noopener"><span data-lang="zh">中国城镇就业质量指数研究</span><span data-lang="en">A Study of China&#x27;s Urban Employment Quality Index</span></a></div><div class="pub-meta"><span data-lang="zh">人口和就业统计司课题组、贾毓慧、冯帅章（2020）</span><span data-lang="en">Research Group of the Department of Population and Employment Statistics, Jia, Y., &amp; Feng, S. (2020)</span></div><div class="pub-outlet"><span data-lang="zh">《调研世界》第6期，10–15页（参与合作报告）</span><span data-lang="en">The World of Survey and Research, No. 6, 10–15 (contributed to collaborative report)</span></div></li></ul></section><section id="media" class="listing"><h2 data-lang="zh">评论文章</h2><h2 data-lang="en">Commentary</h2><ul class="pub-list"><li class="pub-item"><div class="pub-title"><a href="https://www.thepaper.cn/newsDetail_forward_14546493" rel="noopener"><span data-lang="zh">《摇滚吧，经济学》：透过音乐窥探经济生活</span><span data-lang="en">Rock On, Economics: Exploring Economic Life through Music</span></a></div><div class="pub-meta"><span data-lang="zh">卢晶亮（2021年9月17日）</span><span data-lang="en">Lu, J. (September 17, 2021)</span></div><div class="pub-outlet"><span data-lang="zh">澎湃新闻</span><span data-lang="en">The Paper</span></div></li><li class="pub-item"><div class="pub-title"><a href="https://www.nopss.gov.cn/n1/2019/1119/c219470-31462599.html" rel="noopener"><span data-lang="zh">分配性国民经济核算：解析与启示</span><span data-lang="en">Distributional National Accounts: Interpretation and Implications</span></a></div><div class="pub-meta"><span data-lang="zh">卢晶亮（2019年11月19日）</span><span data-lang="en">Lu, J. (November 19, 2019)</span></div><div class="pub-outlet"><span data-lang="zh">中国社会科学报</span><span data-lang="en">Chinese Social Sciences Today</span></div></li><li class="pub-item"><div class="pub-title"><a href="https://www.thepaper.cn/newsDetail_forward_2069523" rel="noopener"><span data-lang="zh">新时代如何实现更高质量和更充分就业</span><span data-lang="en">How to Achieve Higher-Quality and Fuller Employment in the New Era</span></a></div><div class="pub-meta"><span data-lang="zh">冯帅章、卢晶亮（2018年4月12日）</span><span data-lang="en">Feng, S., &amp; Lu, J. (April 12, 2018)</span></div><div class="pub-outlet"><span data-lang="zh">澎湃新闻</span><span data-lang="en">The Paper</span></div></li></ul></section><section id="teaching" class="listing"><h2 data-lang="zh">教学经历</h2><h2 data-lang="en">Teaching</h2><ul class="pub-list"><li class="pub-item"><div class="pub-title"><span data-lang="zh">中国劳动力市场专题研究（本科生）</span><span data-lang="en">Topics in China&#x27;s Labor Market (Undergraduate)</span></div><div class="pub-meta">2025, 2026</div></li><li class="pub-item"><div class="pub-title"><span data-lang="zh">劳动经济学专题研究（硕士生）</span><span data-lang="en">Topics in Labor Economics (Master’s)</span></div><div class="pub-meta">2018, 2019, 2023, 2024, 2025, 2026</div></li><li class="pub-item"><div class="pub-title"><span data-lang="zh">劳动经济学研究（博士生）</span><span data-lang="en">Research in Labor Economics (Doctoral)</span></div><div class="pub-meta">2021, 2022</div></li><li class="pub-item"><div class="pub-title"><span data-lang="zh">分解方法在劳动经济学中的应用（湘潭大学短期课程）</span><span data-lang="en">Decomposition Methods in Labor Economics (Short Course, Xiangtan University)</span></div><div class="pub-meta">2019, 2021</div></li></ul></section><section id="service"><h2 data-lang="zh">学术服务</h2><h2 data-lang="en">Academic Service</h2><div data-lang="zh"><p>担任《经济学（季刊）》《管理世界》《经济研究》《世界经济》《中国工业经济》《财经研究》《世界经济文汇》《产业经济评论》《系统工程理论与实践》《经济科学》，<em lang="en">Journal of Population Economics</em>、<em lang="en">Economics of Transition and Institutional Change</em>、<em lang="en">Economic Modelling</em>、<em lang="en">China Economic Quarterly International</em>、<em lang="en">China Economic Review</em>、<em lang="en">Humanities and Social Sciences Communications</em> 等期刊匿名审稿专家，国家自然科学基金项目通讯评审专家。</p>
+</div><div data-lang="en"><p>He serves as an anonymous referee for Chinese academic journals including <em>China Economic Quarterly</em>, <em>Management World</em>, <em>Economic Research Journal</em>, <em>The Journal of World Economy</em>, <em>China Industrial Economics</em>, <em>Journal of Finance and Economics</em>, <em>World Economic Papers</em>, <em>Industrial Economics Review</em>, <em>Systems Engineering — Theory &amp; Practice</em>, and <em>Economic Science</em>, as well as <em>Journal of Population Economics</em>, <em>Economics of Transition and Institutional Change</em>, <em>Economic Modelling</em>, <em>China Economic Quarterly International</em>, <em>China Economic Review</em>, and <em>Humanities and Social Sciences Communications</em>. He also reviews grant proposals for the National Natural Science Foundation of China.</p></div></section><section id="consulting"><h2 data-lang="zh">政策咨询</h2><h2 data-lang="en">Policy Consulting</h2><p data-lang="zh">参与完成国家统计局人口和就业统计司、国家统计局广东调查总队、广东省委改革办、广东省委财经办等机构委托的政策研究与咨询工作。</p><p data-lang="en">He has contributed to commissioned policy research and consulting for the Department of Population and Employment Statistics of the National Bureau of Statistics of China, the NBS Guangdong Survey Office, and the Guangdong Provincial offices for reform and for financial and economic affairs, among others.</p></section>
+</div></div></div></main>
+<footer><div class="wrap">卢晶亮 · Jingliang Lu</div></footer>
+<script>
+(function(){
+ const root=document.documentElement, buttons=[...document.querySelectorAll('[data-switch]')];
+ function setLanguage(lang,save){
+   const en=lang==='en';
+   root.lang=en?'en':'zh-CN';
+   document.title=en?'Jingliang Lu | Jinan University':'卢晶亮 | Jingliang Lu';
+   document.querySelector('nav').setAttribute('aria-label',en?'Site navigation':'网站导航');
+   buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.switch===lang)));
+   if(save){try{localStorage.setItem('jingliang-lu-language',lang)}catch(e){};try{const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u)}catch(e){}}
+ }
+ let lang='zh';
+ try{const explicit=new URLSearchParams(location.search).get('lang');lang=explicit==='en'||explicit==='zh'?explicit:(localStorage.getItem('jingliang-lu-language')||'zh')}catch(e){}
+ setLanguage(lang==='en'?'en':'zh',false);
+ buttons.forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.switch,true)));
+ const views={home:['research'],publications:['publications','chapters'],briefs:['briefs'],reports:['reports'],consulting:['consulting'],media:['media'],teaching:['teaching'],service:['service']};
+ const aliases={research:'home',contact:'home',chapters:'publications'};
+ const sections=[...document.querySelectorAll('.content > section')];
+ function renderView(scroll){
+   const hash=location.hash.slice(1);
+   const view=Object.hasOwn(views,hash)?hash:(aliases[hash]||'home');
+   root.dataset.view=view;
+   document.querySelector('.sidebar').hidden=view!=='home';
+   document.querySelector('.intro').hidden=view!=='home';
+   sections.forEach(section=>{
+     section.hidden=!views[view].includes(section.id);
+     section.classList.toggle('view-first',section.id===views[view][0]);
+   });
+   document.querySelectorAll('[data-view-link]').forEach(a=>{
+     if(a.dataset.viewLink===view)a.setAttribute('aria-current','page');
+     else a.removeAttribute('aria-current');
+   });
+   if(scroll){
+     if(['contact','chapters'].includes(hash)){
+       document.getElementById(hash)?.scrollIntoView({block:'start',behavior:'instant'});
+     }else window.scrollTo({top:0,behavior:'instant'});
+   }
+ }
+ window.addEventListener('hashchange',()=>renderView(true));
+ renderView(false);
+})();
+</script>
+</body></html>
